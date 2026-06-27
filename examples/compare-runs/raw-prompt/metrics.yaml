@@ -1,0 +1,10 @@
+name: raw prompt
+test_pass: false
+lint_pass: true
+typecheck_pass: false
+diff_size: 420
+touched_files: 18
+failure_mode: shallow QA
+rerun_count: 2
+time_minutes: 34
+cost_usd: 1.2

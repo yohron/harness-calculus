@@ -1,0 +1,11 @@
+name: bugfix-light
+recommended_level: 1
+task_shape:
+  ambiguity: low
+  blast_radius: low
+  verification_surface: high
+components:
+  - Acceptance Criteria
+  - Test Gate
+failure_modes:
+  - premature completion

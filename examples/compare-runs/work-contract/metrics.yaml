@@ -1,0 +1,10 @@
+name: work contract
+test_pass: true
+lint_pass: true
+typecheck_pass: true
+diff_size: 260
+touched_files: 9
+failure_mode: "-"
+rerun_count: 0
+time_minutes: 41
+cost_usd: 1.7

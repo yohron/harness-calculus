@@ -1,0 +1,19 @@
+name: refactor-phased
+recommended_level: 4
+task_shape:
+  blast_radius: high
+  context_depth: high
+  rollback_difficulty: high
+components:
+  - Context Package
+  - Work Contract
+  - Acceptance Criteria
+  - Test Gate
+  - Human Checkpoint
+  - Rollback Plan
+  - Reviewer Checklist
+failure_modes:
+  - context loss
+  - hidden dependency miss
+  - over-editing
+  - rollback difficulty

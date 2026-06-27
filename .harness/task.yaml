@@ -1,0 +1,42 @@
+task:
+  title: "Maintain Harness Calculus MVP"
+  description: |
+    Keep the TypeScript CLI aligned with requirement.md: deterministic task
+    classification, harness recommendation, package generation, repository
+    audit, and run comparison.
+
+repo:
+  stack:
+    - Node.js
+    - TypeScript
+  test_command: "npm test"
+  lint_command: "npm run lint"
+  typecheck_command: "npm run typecheck"
+
+constraints:
+  allowed_paths:
+    - "src/**"
+    - "docs/**"
+    - "examples/**"
+    - "harnesses/**"
+    - "README.md"
+    - "AGENTS.md"
+    - "package.json"
+  forbidden_paths:
+    - "node_modules/**"
+    - "dist/**"
+  must_not:
+    - "Do not add an LLM dependency to the deterministic MVP recommendation path."
+    - "Do not replace explicit rule scoring with opaque model judgment."
+
+risk:
+  ambiguity: medium
+  blast_radius: medium
+  verification_surface: high
+  security_sensitivity: low
+  human_taste_dependency: low
+
+expected_output:
+  - "Working CLI"
+  - "Passing tests"
+  - "Updated documentation"

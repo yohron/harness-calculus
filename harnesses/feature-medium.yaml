@@ -1,0 +1,19 @@
+name: feature-medium
+recommended_level: 3
+task_shape:
+  ambiguity: medium
+  blast_radius: medium
+  verification_surface: medium
+components:
+  - Context Package
+  - Work Contract
+  - Acceptance Criteria
+  - Test Gate
+  - Evaluator Rubric
+  - Human Checkpoint
+  - Reviewer Checklist
+failure_modes:
+  - spec drift
+  - shallow QA
+  - hallucinated success
+  - over-editing

@@ -1,0 +1,28 @@
+risk_factors:
+  ambiguity:
+    low: 0
+    medium: 2
+    high: 4
+  blast_radius:
+    low: 0
+    medium: 3
+    high: 5
+  verification_surface:
+    high: 0
+    medium: 2
+    low: 5
+  security_sensitivity:
+    low: 0
+    medium: 4
+    high: 8
+  human_taste_dependency:
+    low: 0
+    medium: 2
+    high: 4
+
+operating_envelope:
+  "0-4": "Level 1 - Agent Draft Only"
+  "5-9": "Level 2 - Agent Implements + Human Reviews"
+  "10-15": "Level 3 - Agent Implements + Tests + Opens PR"
+  "16-22": "Level 4 - Full Harness + Human Checkpoint"
+  "23+": "Level 0 - Human Lead Required"

@@ -1,0 +1,38 @@
+task:
+  title: "Add notification toggle to user settings"
+  description: |
+    Add an on/off notification toggle to the existing settings screen and persist
+    the preference in the database.
+
+repo:
+  stack:
+    - Next.js
+    - TypeScript
+    - Prisma
+  test_command: "npm test"
+  lint_command: "npm run lint"
+  typecheck_command: "npm run typecheck"
+
+constraints:
+  allowed_paths:
+    - "app/settings/**"
+    - "components/settings/**"
+    - "prisma/schema.prisma"
+  forbidden_paths:
+    - "app/auth/**"
+    - "lib/payment/**"
+  must_not:
+    - "Do not change authentication logic."
+    - "Do not make destructive changes to existing database columns."
+
+risk:
+  ambiguity: medium
+  blast_radius: medium
+  verification_surface: medium
+  security_sensitivity: low
+  human_taste_dependency: high
+
+expected_output:
+  - "Implementation PR"
+  - "Passing tests"
+  - "Reviewer checklist"

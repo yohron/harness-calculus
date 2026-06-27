@@ -1,0 +1,42 @@
+task:
+  title: "Refactor account settings data access"
+  description: |
+    Consolidate duplicated account settings data access across multiple routes
+    without changing user-visible behavior.
+
+repo:
+  stack:
+    - Node.js
+    - TypeScript
+    - PostgreSQL
+  test_command: "npm test"
+  lint_command: "npm run lint"
+  typecheck_command: "npm run typecheck"
+
+constraints:
+  allowed_paths:
+    - "app/account/**"
+    - "lib/account/**"
+    - "tests/account/**"
+  forbidden_paths:
+    - "lib/auth/**"
+    - "lib/payment/**"
+  must_not:
+    - "Do not change API response shapes."
+    - "Do not modify authentication or billing behavior."
+
+risk:
+  ambiguity: medium
+  blast_radius: high
+  verification_surface: medium
+  security_sensitivity: medium
+  human_taste_dependency: low
+  context_depth: high
+  dependency_hiddenness: high
+  rollback_difficulty: high
+
+expected_output:
+  - "Phased implementation"
+  - "Passing verification commands"
+  - "Reviewer checklist"
+  - "Rollback notes"

@@ -1,0 +1,30 @@
+task:
+  title: "Fix incorrect empty-state copy on the project list"
+  description: |
+    Replace the stale empty-state message with the current product copy.
+
+repo:
+  stack:
+    - React
+    - TypeScript
+  test_command: "npm test"
+  lint_command: "npm run lint"
+
+constraints:
+  allowed_paths:
+    - "components/projects/**"
+  forbidden_paths:
+    - "lib/billing/**"
+  must_not:
+    - "Do not change data loading behavior."
+
+risk:
+  ambiguity: low
+  blast_radius: low
+  verification_surface: high
+  security_sensitivity: low
+  human_taste_dependency: low
+
+expected_output:
+  - "Small implementation diff"
+  - "Passing tests"
