@@ -1,0 +1,38 @@
+{
+  "name": "harness-calculus",
+  "version": "0.1.0",
+  "description": "Design the minimal reliable harness for delegating software tasks to AI coding agents.",
+  "type": "module",
+  "bin": {
+    "harness-calculus": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "examples",
+    "harnesses"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test dist/**/*.test.js",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai-agent",
+    "coding-agent",
+    "cli",
+    "harness",
+    "context-engineering"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
